@@ -8,19 +8,26 @@
   <title>Rutas de Naturaleza</title>
   <meta name="description" content="Rutas para caminar y desconectarte de la ciudad.">
 
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EF1ZFBDHD0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-EF1ZFBDHD0');
+  </script>
+
   <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
-
   <header>
     <h1>Rutas de Naturaleza</h1>
     <p>Elige una ruta, prepara tu mochila y sal a caminar este fin de semana.</p>
   </header>
 
   <main>
-
-    <!-- Imagen principal optimizada -->
+    <!-- Portada optimizada -->
     <img src="img/portada.webp"
          alt="Paisaje de montaña"
          width="1200"
@@ -30,40 +37,32 @@
     <h2>Rutas recomendadas</h2>
 
     <div class="rutas">
-
-      <!-- Ruta 1 -->
       <article>
         <img src="img/ruta1.webp"
              alt="Foto de la ruta 1"
              width="600"
              height="400"
              loading="lazy">
-
         <h3>Ruta 1 · Nivel fácil</h3>
       </article>
 
-      <!-- Ruta 2 -->
       <article>
         <img src="img/ruta2.webp"
              alt="Foto de la ruta 2"
              width="600"
              height="400"
              loading="lazy">
-
         <h3>Ruta 2 · Nivel medio</h3>
       </article>
 
-      <!-- Ruta 3 -->
       <article>
         <img src="img/ruta3.webp"
              alt="Foto de la ruta 3"
              width="600"
              height="400"
              loading="lazy">
-
         <h3>Ruta 3 · Nivel difícil</h3>
       </article>
-
     </div>
 
     <h2>Preguntas frecuentes</h2>
@@ -72,7 +71,6 @@
       <summary>¿Qué debo llevar?</summary>
       <p>Agua, protector solar, una casaca y zapatillas cómodas.</p>
     </details>
-
   </main>
 
   <footer>
@@ -81,9 +79,7 @@
        rel="noopener noreferrer">
       Planifica tu ruta en OpenStreetMap
     </a>
-
     <p>TECSUP - Diseño y Desarrollo de Software</p>
   </footer>
-
 </body>
 </html>
